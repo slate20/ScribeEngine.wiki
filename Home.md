@@ -1,3 +1,5 @@
+# Scribe Engine User Guide
+
 Welcome to Scribe Engine, a powerful and modern text-based game engine that combines the simplicity of traditional interactive fiction with the flexibility of Python scripting and web technologies.
 
 ## What is Scribe Engine?
