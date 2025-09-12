@@ -49,7 +49,7 @@ If you're eager to dive in:
 4. Use the live preview to see your changes instantly
 5. Build your game for distribution when ready
 
-For detailed instructions, continue to [Getting Started](01-Getting-Started.md).
+For detailed instructions, continue to [Getting Started](1.-Getting-Started-With-Scribe-Engine).
 
 ## Community and Support
 
