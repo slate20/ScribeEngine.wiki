@@ -32,7 +32,7 @@ This guide is organized to take you from your first Scribe Engine project to adv
 
 1. **[Getting Started](1.-Getting-Started-With-Scribe-Engine)** - Install, create your first project, and understand the basics
 2. **[Game Structure and Syntax](2.-Game-Structure-and-Syntax)** - Learn the .tgame file format and passage structure
-3. **[Python in Passages](3.-Python-in-Your-Game)** - Embed logic and create dynamic content
+3. **[Python in Your Game](3.-Python-in-Your-Game)** - Embed logic and create dynamic content
 4. **[Classes and State Management](4.-Classes-and-State)** - Manage game state with custom objects
 5. **[Theming and Styling](5.-Theming-and-Styling)** - Customize the visual appearance of your games
 6. **[Using the IDE](6.-Using-the-IDE)** - Master the integrated development environment
