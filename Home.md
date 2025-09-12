@@ -31,13 +31,13 @@ Scribe Engine follows these core principles:
 This guide is organized to take you from your first Scribe Engine project to advanced techniques:
 
 1. **[Getting Started](1.-Getting-Started-With-Scribe-Engine)** - Install, create your first project, and understand the basics
-2. **[Game Structure and Syntax](02-Game-Structure-and-Syntax.md)** - Learn the .tgame file format and passage structure
-3. **[Python in Passages](03-Python-in-Passages.md)** - Embed logic and create dynamic content
-4. **[Classes and State Management](04-Classes-and-State.md)** - Manage game state with custom objects
-5. **[Theming and Styling](05-Theming-and-Styling.md)** - Customize the visual appearance of your games
-6. **[Using the IDE](06-Using-the-IDE.md)** - Master the integrated development environment
-7. **[Advanced Features](07-Advanced-Features.md)** - Custom Python modules, complex systems, and distribution
-8. **[CLI Development Workflow](08-CLI-Development.md)** - Alternative workflow for external editors
+2. **[Game Structure and Syntax](2.-Game-Structure-and-Syntax)** - Learn the .tgame file format and passage structure
+3. **[Python in Passages](3.-Python-in-Your-Game)** - Embed logic and create dynamic content
+4. **[Classes and State Management](4.-Classes-and-State)** - Manage game state with custom objects
+5. **[Theming and Styling](5.-Theming-and-Styling)** - Customize the visual appearance of your games
+6. **[Using the IDE](6.-Using-the-IDE)** - Master the integrated development environment
+7. **[Advanced Features](7.-Advanced-Concepts)** - Custom Python modules, complex systems, and distribution
+8. **[CLI Development Workflow](8.-CLI-Development)** - Alternative workflow for external editors
 
 ## Quick Start
 
