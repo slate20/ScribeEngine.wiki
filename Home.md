@@ -30,7 +30,7 @@ Scribe Engine follows these core principles:
 
 This guide is organized to take you from your first Scribe Engine project to advanced techniques:
 
-1. **[Getting Started](01-Getting-Started.md)** - Install, create your first project, and understand the basics
+1. **[Getting Started](1.-Getting-Started-With-Scribe-Engine)** - Install, create your first project, and understand the basics
 2. **[Game Structure and Syntax](02-Game-Structure-and-Syntax.md)** - Learn the .tgame file format and passage structure
 3. **[Python in Passages](03-Python-in-Passages.md)** - Embed logic and create dynamic content
 4. **[Classes and State Management](04-Classes-and-State.md)** - Manage game state with custom objects
