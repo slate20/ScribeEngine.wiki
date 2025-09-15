@@ -50,10 +50,3 @@ If you're eager to dive in:
 5. Build your game for distribution when ready
 
 For detailed instructions, continue to [Getting Started](1.-Getting-Started-With-Scribe-Engine).
-
-## Community and Support
-
-- **GitHub Repository**: [Link to repository]
-- **Issue Tracker**: Report bugs and request features
-- **Wiki**: Additional examples and community contributions
-- **Discord/Forum**: [If available] Community discussion and help
