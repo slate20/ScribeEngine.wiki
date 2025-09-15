@@ -10,11 +10,10 @@ Scribe Engine is designed for developers who want to create rich, interactive te
 
 - **Modern IDE Integration**: Full-featured integrated development environment with syntax highlighting, live preview, and debugging
 - **Python-Powered Logic**: Embed Python code directly in your story passages for complex game mechanics
-- **Object-Oriented State Management**: Use custom Player classes and natural Python syntax for game state
+- **Object-Oriented State Management**: Use custom Classes and natural Python syntax for game state
 - **Live Preview**: See your changes instantly without rebuilding
 - **Flexible Theming**: Customize the look and feel with CSS or use built-in themes
-- **Desktop Distribution**: Build standalone executables for easy distribution
-- **Web-Based Runtime**: Games run in any modern web browser
+- **Desktop Distribution**: Build standalone executables for easy distribution to players
 
 ## Philosophy
 
