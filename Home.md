@@ -8,44 +8,37 @@ Scribe Engine is designed for developers who want to create rich, interactive te
 
 ## Key Features
 
-- **Modern IDE Integration**: Full-featured integrated development environment with syntax highlighting, live preview, and debugging
-- **Python-Powered Logic**: Embed Python code directly in your story passages for complex game mechanics
-- **Object-Oriented State Management**: Use custom Classes and natural Python syntax for game state
-- **Live Preview**: See your changes instantly without rebuilding
-- **Flexible Theming**: Customize the look and feel with CSS or use built-in themes
-- **Desktop Distribution**: Build standalone executables for easy distribution to players
+- **Modern IDE Integration**: Full-featured integrated development environment with syntax highlighting, live preview, and debugging.
+    
+- **Python-Powered Logic**: Embed Python code directly in your story passages for complex game mechanics.
+    
+- **Object-Oriented State Management**: Use custom Player classes and natural Python syntax for game state.
+    
+- **Live Preview**: See your changes instantly without rebuilding.
+    
+- **Flexible Theming**: Customize the look and feel with CSS or use built-in themes.
+    
+- **Desktop Distribution**: Build standalone executables for easy distribution.
+    
+- **Web-Based Runtime**: Games run in any modern web browser, using standard HTML and CSS.
+    
 
-## Philosophy
+## How to Use This Guide
 
-Scribe Engine follows these core principles:
+This guide is organized to take you from your first project to advanced development techniques in a logical progression. We recommend reading the documents in order.
 
-1. **Developer-Friendly**: Use familiar tools and syntax (Python, HTML, CSS) rather than proprietary scripting languages
-2. **No Artificial Limitations**: If you can code it in Python, you can use it in your game
-3. **Modern Web Standards**: Built on proven web technologies for reliability and compatibility
-4. **Rapid Iteration**: Live preview and hot-reloading for fast development cycles
-5. **Professional Distribution**: Create polished, distributable games that feel like native applications
-
-## Documentation Structure
-
-This guide is organized to take you from your first Scribe Engine project to advanced techniques:
-
-1. **[Getting Started](1.-Getting-Started-With-Scribe-Engine)** - Install, create your first project, and understand the basics
-2. **[Game Structure and Syntax](2.-Game-Structure-and-Syntax)** - Learn the .tgame file format and passage structure
-3. **[Python in Your Game](3.-Python-in-Your-Game)** - Embed logic and create dynamic content
-4. **[Classes and State Management](4.-Classes-and-State)** - Manage game state with custom objects
-5. **[Theming and Styling](5.-Theming-and-Styling)** - Customize the visual appearance of your games
-6. **[Using the IDE](6.-Using-the-IDE)** - Master the integrated development environment
-7. **[Advanced Features](7.-Advanced-Concepts)** - Custom Python modules, complex systems, and distribution
-8. **[CLI Development Workflow](8.-CLI-Development)** - Alternative workflow for external editors
-
-## Quick Start
-
-If you're eager to dive in:
-
-1. Download and run the Scribe Engine executable
-2. Create a new project from the startup screen
-3. Open the default story file and start editing
-4. Use the live preview to see your changes instantly
-5. Build your game for distribution when ready
-
-For detailed instructions, continue to [Getting Started](1.-Getting-Started-With-Scribe-Engine).
+1. [**Getting Started**](1.-Getting-Started) - Install the engine, create your first project, and run your first game.
+    
+2. [**Using the IDE**](2.-Using-the-IDE) - Master the integrated development environment for a fast and efficient workflow.
+    
+3. [**Game Structure and Syntax**](3.-Game-Structure-and-Syntax) - Learn the `.tgame` file format, passage structure, links, and special syntax.
+    
+4. [**Python and Templates**](4.-Python-and-Templates) - Embed Python logic and use the Jinja2 templating engine to create dynamic content.
+    
+5. [**State Management and Classes**](5.-State-Management-and-Classes) - Manage game state effectively with custom Python classes and objects.
+    
+6. [**Theming and Styling**](6.-Theming-and-Styling) - Customize the visual appearance of your games with CSS.
+    
+7. [**Advanced Concepts**](7.-Advanced-Concepts) - Explore custom Python modules, complex systems, and game distribution.
+    
+8. [**CLI Development Workflow**](8.-CLI-Development-Workflow) - Learn an alternative workflow for using external editors like VS Code or Vim.
