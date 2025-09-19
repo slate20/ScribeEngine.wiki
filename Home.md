@@ -20,8 +20,6 @@ Scribe Engine is designed for developers who want to create rich, interactive te
     
 - **Desktop Distribution**: Build standalone executables for easy distribution.
     
-- **Web-Based Runtime**: Games run in any modern web browser, using standard HTML and CSS.
-    
 
 ## How to Use This Guide
 
